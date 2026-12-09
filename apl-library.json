@@ -1,20 +1,20 @@
 {
-  "name": "python_zenity_wrapper",
-  "package": "python-zenity-wrapper",
-  "version": "1.0.0",
-  "title": "مكتبة python_zenity_wrapper — مكتبة demo للغة APL للغة APL",
-  "description": "مكتبة demo للغة APL. كلمات عربية للغة APL تلف حزمة demo.",
-  "entry": "python_zenity_wrapper_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "python-zenity-wrapper"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "python_zenity_wrapper"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-python_zenity_wrapper"
+ "name": "python_zenity_wrapper",
+ "package": "python-zenity-wrapper",
+ "version": "1.0.0",
+ "title": "مكتبة python_zenity_wrapper للغة APL",
+ "description": "مكتبة demo للغة APL. كلمات عربية للغة APL تلف حزمة demo.",
+ "entry": "python_zenity_wrapper_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "python-zenity-wrapper"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "python_zenity_wrapper"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-python_zenity_wrapper"
 }
